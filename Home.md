@@ -1,1 +1,1 @@
-Welcome to the unraid-tailscale wiki!
+This unRAID plugin installs Tailscale as a plugin instead of as a Docker container. This allows connection via Tailscale even if the array is stopped. 
